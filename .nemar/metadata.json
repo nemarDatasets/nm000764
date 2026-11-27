@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome (fNIRS)",
-  "description": "This dataset contains simultaneous fNIRS and EEG/EOG/EMG recordings acquired during brain-computer interface (BCI) sessions in four patients with advanced amyotrophic lateral sclerosis in the completely locked-in state (CLIS). It is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release, covering 8 fNIRS recordings and the matching BrainVision EEG recordings. The data support psychophysiological assessment of patients who have no means of communication.",
-  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm (raw continuous-wave intensity) and converted from NIRx files to SNIRF. EEG, EOG and EMG were recorded with BrainVision at 500 Hz during BCI blocks across multiple days (day = session, block = run). No signals were filtered or resampled during conversion.",
+  "description": "This dataset contains simultaneous fNIRS and EEG/EOG/EMG recordings from four patients with advanced amyotrophic lateral sclerosis in the completely locked-in state (CLIS), collected during brain-computer interface (BCI) sessions over several days. The fNIRS data (NIRx, 760 and 850 nm) are converted to BIDS-NIRS (SNIRF), and the matching BrainVision EEG recordings of the same BCI blocks are included. It supports psychophysiological assessment of patients who have no means of communication.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system at 760 and 850 nm. EEG, EOG and EMG were recorded with BrainAmp amplifiers at 500 Hz during BCI blocks across sessions (days). Raw NIRx files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,15 +17,6 @@
       "term": "EEG"
     },
     {
-      "term": "EOG"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "Amyotrophic Lateral Sclerosis",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
@@ -37,9 +28,16 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Brain-Computer Interfaces",
+      "term": "Electromyography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EOG"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -77,7 +75,6 @@
     ".eeg",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -85,8 +82,7 @@
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "4d3a6b1f2527cc8c207beeaef9151f5f2ad1607366d06dc8d1f2baa32f7ed10b"
+  "source_hash": "2037b7bcd1484376f6e8e968f1def0f26c7d53a246dc65875b3d4453c3ba4724"
 }
