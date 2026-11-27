@@ -1,0 +1,59 @@
+{
+ "id": "zenodo_4501987",
+ "qc_version": "qc-1",
+ "tree": "<NEMAR_WORKSPACE>",
+ "n_recordings": 8,
+ "n_read": 8,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 8,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 8
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 768
+   },
+   "units_snirf": {
+    "none": 768
+   },
+   "median_channel_sd_p50": 0.00817995,
+   "median_channel_sd_range": [
+    0.00224284,
+    0.0352137
+   ],
+   "median_level_p50": 0.249587,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "3.47222": 8
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 1e-06,
+  "time_unit": {
+   "s": 8
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 8,
+  "events_total": 1770,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 2.3
+}

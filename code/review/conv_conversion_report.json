@@ -1,0 +1,370 @@
+{
+  "id": "zenodo_4501987",
+  "cid": "zenodo:4501987",
+  "format": "nirx",
+  "formats_seen": {
+    "nirx": 8,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 8,
+  "recordings": [
+    {
+      "bids": "sub-01/ses-1/nirs/sub-01_ses-1_task-BCI_run-1_nirs.snirf",
+      "format": "nirx",
+      "n_times_src": 8891,
+      "n_times_out": 8891,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 3.4722220000000013,
+      "fs_out": 3.4722220000000013,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 328,
+      "events_out": 328,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 8891,
+      "mne_n_ch": 96,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "1 trailing line(s) with another column count (end marker) dropped from .wl files"
+      ],
+      "events_stats": {
+        "raw_rows": 328,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 328,
+      "events_tsv": 328,
+      "fs": 3.47222,
+      "duration_s": 2560.61,
+      "pos_dim": 0,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.snirf",
+      "format": "nirx",
+      "n_times_src": 1550,
+      "n_times_out": 1550,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 3.4722220000000013,
+      "fs_out": 3.4722220000000013,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 82,
+      "events_out": 82,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 1550,
+      "mne_n_ch": 96,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "1 trailing line(s) with another column count (end marker) dropped from .wl files"
+      ],
+      "events_stats": {
+        "raw_rows": 82,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 82,
+      "events_tsv": 82,
+      "fs": 3.47222,
+      "duration_s": 446.4,
+      "pos_dim": 0,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-04/ses-2/nirs/sub-04_ses-2_task-BCI_run-1_nirs.snirf",
+      "format": "nirx",
+      "n_times_src": 1166,
+      "n_times_out": 1166,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 3.4722220000000013,
+      "fs_out": 3.4722220000000013,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 15,
+      "events_out": 15,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 1166,
+      "mne_n_ch": 96,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "1 trailing line(s) with another column count (end marker) dropped from .wl files"
+      ],
+      "events_stats": {
+        "raw_rows": 15,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 15,
+      "events_tsv": 15,
+      "fs": 3.47222,
+      "duration_s": 335.808,
+      "pos_dim": 0,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-04/ses-2/nirs/sub-04_ses-2_task-BCI_run-2_nirs.snirf",
+      "format": "nirx",
+      "n_times_src": 8929,
+      "n_times_out": 8929,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 3.4722220000000013,
+      "fs_out": 3.4722220000000013,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 345,
+      "events_out": 345,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 8929,
+      "mne_n_ch": 96,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "1 trailing line(s) with another column count (end marker) dropped from .wl files"
+      ],
+      "events_stats": {
+        "raw_rows": 345,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 345,
+      "events_tsv": 345,
+      "fs": 3.47222,
+      "duration_s": 2571.55,
+      "pos_dim": 0,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-09/ses-1/nirs/sub-09_ses-1_task-BCI_run-1_nirs.snirf",
+      "format": "nirx",
+      "n_times_src": 2689,
+      "n_times_out": 2689,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 3.4722220000000013,
+      "fs_out": 3.4722220000000013,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 43,
+      "events_out": 43,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2689,
+      "mne_n_ch": 96,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "1 trailing line(s) with another column count (end marker) dropped from .wl files"
+      ],
+      "events_stats": {
+        "raw_rows": 43,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 43,
+      "events_tsv": 43,
+      "fs": 3.47222,
+      "duration_s": 774.432,
+      "pos_dim": 0,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-09/ses-1/nirs/sub-09_ses-1_task-BCI_run-2_nirs.snirf",
+      "format": "nirx",
+      "n_times_src": 13125,
+      "n_times_out": 13125,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 3.4722220000000013,
+      "fs_out": 3.4722220000000013,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 382,
+      "events_out": 382,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13125,
+      "mne_n_ch": 96,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "1 trailing line(s) with another column count (end marker) dropped from .wl files"
+      ],
+      "events_stats": {
+        "raw_rows": 382,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 382,
+      "events_tsv": 382,
+      "fs": 3.47222,
+      "duration_s": 3780.0,
+      "pos_dim": 0,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-17/ses-1/nirs/sub-17_ses-1_task-BCI_run-1_nirs.snirf",
+      "format": "nirx",
+      "n_times_src": 16060,
+      "n_times_out": 16060,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 3.4722220000000013,
+      "fs_out": 3.4722220000000013,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 329,
+      "events_out": 329,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16060,
+      "mne_n_ch": 96,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "1 trailing line(s) with another column count (end marker) dropped from .wl files"
+      ],
+      "events_stats": {
+        "raw_rows": 329,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 329,
+      "events_tsv": 329,
+      "fs": 3.47222,
+      "duration_s": 4625.28,
+      "pos_dim": 0,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-17/ses-2/nirs/sub-17_ses-2_task-BCI_run-1_nirs.snirf",
+      "format": "nirx",
+      "n_times_src": 5221,
+      "n_times_out": 5221,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 3.4722220000000013,
+      "fs_out": 3.4722220000000013,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 246,
+      "events_out": 246,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5221,
+      "mne_n_ch": 96,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "1 trailing line(s) with another column count (end marker) dropped from .wl files"
+      ],
+      "events_stats": {
+        "raw_rows": 246,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 246,
+      "events_tsv": 246,
+      "fs": 3.47222,
+      "duration_s": 1503.65,
+      "pos_dim": 0,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 8
+  },
+  "subjects": 4,
+  "subjects_census": "2",
+  "subjects_expected": 4,
+  "hours": 4.61,
+  "n_ok": 8,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 16.4
+}

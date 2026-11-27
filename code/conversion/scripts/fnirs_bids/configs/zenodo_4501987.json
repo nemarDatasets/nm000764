@@ -1,0 +1,16 @@
+{
+ "formats": ["nirx"],
+ "exclude_regex": "(^|!|/)__MACOSX/|/\\._",
+ "subject_regex": "^P(\\d+)/",
+ "session_regex": "/BCI/D(\\d+)/",
+ "run_regex": "/NIRS/S(\\d+)/",
+ "task_regex": "^P\\d+/(BCI)/",
+ "subjects_expected": 4,
+ "subjects_evidence": "four patient archives P01.zip, P04.zip, P09.zip, P17.zip (folders P01/, P04/, P09/, P17/); Zenodo description: 'psychophysiological assessment of four patients with amyotrophic lateral sclerosis (ALS) ... complete locked-in syndrome (CLIS)'. The census value 2 (measured file/folder names) is wrong.",
+ "known_gaps": [
+  "every NIRStar .wl1/.wl2 file ends with one extra line holding the single value -1.000000e+00 (end-of-recording trailer, not a sample); it is not converted",
+  "nosatflags_wl*, .dat, .avg (NIRStar derived files) next to some recordings are not converted",
+  "EEG and other modalities in the patient archives are outside this fNIRS conversion",
+  "BCI folder layout D<k>/NIRS/S<m>: D taken as session (day), S as run; their meaning is not stated beyond the folder names"
+ ]
+}

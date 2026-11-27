@@ -1,0 +1,360 @@
+{
+ "nm": "nm000764",
+ "written_utc": "2026-11-08T21:54:25Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000764",
+  "branch": "main",
+  "sha": "f09d3df1c2bdfad526487bc15a28e46171edc4dd",
+  "commit_date": "2026-11-08T18:22:27+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T21:42:32.697867+00:00",
+  "method": "fresh exact main clone; root-subject sidecar/channel/header comparison, counts, maps and Known issues re-evaluated; no signal downloads"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1016/j.clinph.2021.01.013",
+  "title": "Neurophysiological aspects of the completely locked-in syndrome in patients with advanced amyotrophic lateral sclerosis",
+  "source_kind": "Elsevier Article Retrieval API (TDM, matching only)",
+  "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL",
+  "indexed_text": "text/nm000764__0.txt",
+  "kind": "paper",
+  "first_author": "Majid Khalili‐Ardali",
+  "year": 2021,
+  "licence_of_this_copy": "tdm-only",
+  "plain_text": "text/nm000764.txt",
+  "meta": "text/nm000764.meta.json"
+ },
+ "association": {
+  "verdict": "probable",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "no link to the Zenodo record found in the text; the Zenodo record (k 9) describes the same 4 CLIS patients, four-day visit, EEG/EOG/fNIRS, BCI attempt",
+    "deposit": "ReferencesAndLinks doi:10.5281/zenodo.4501988",
+    "quote": "During a four-day visit, each patient was recorded performing the various passive and active experiments at a sensory, perceptual, and cognitive level.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.4501988 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.4501988; record > description (Abstract), paragraph 5 of text/nm000764__9.txt]",
+    "prior_deposit_snapshot": "ReferencesAndLinks doi:10.5281/zenodo.4501988"
+   },
+   {
+    "what": "N",
+    "paper": "4 patients in CLIS (plus 10 healthy EEG controls)",
+    "deposit": "Current exact main: 4 subjects; nirs8, eeg8",
+    "quote": "A four days visit occurred with all four patients in CLIS.",
+    "location": "Materials and methods",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Materials and methods, paragraph 24 of text/nm000764__0.txt]",
+    "prior_deposit_snapshot": "4 sub-* folders"
+   },
+   {
+    "what": "task",
+    "paper": "simultaneous EEG and fNIRS recordings in a BCI experiment on two days",
+    "deposit": "Current tasks {\"BCI\": 8}",
+    "quote": "On the remaining two days, simultaneous EEG and fNIRS recordings were performed in a BCI experiment.",
+    "location": "Materials and methods",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Materials and methods, paragraph 24 of text/nm000764__0.txt]",
+    "prior_deposit_snapshot": "TaskName BCI, 8 recordings"
+   },
+   {
+    "what": "device",
+    "paper": "EEG BrainAmp only; fNIRS device not described",
+    "deposit": "Current NIRS metadata: {\"Manufacturer\": {\"NIRx Medizintechnik GmbH\": 8}, \"ManufacturersModelName\": {\"NIRSport 8x8 Tandem\": 8}, \"SamplingFrequency\": {\"3.47222\": 8}, \"NIRSSourceOptodeCount\": {\"16\": 8}, \"NIRSDetectorOptodeCount\": {\"16\": 8}}",
+    "quote": "All the EEG was recordings reported here were performed using BrainAmp device",
+    "location": "Materials and methods",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Materials and methods, paragraph 25 of text/nm000764__0.txt]",
+    "prior_deposit_snapshot": "NIRSport 8x8 Tandem, 3.47 Hz, 760/850"
+   },
+   {
+    "what": "authors",
+    "paper": "Khalili-Ardali M. et al. (Clin Neurophysiol 2021), Tuebingen group",
+    "deposit": "Authors: Chaudhary, Ujwal (Zenodo creator)",
+    "prior_deposit_snapshot": "Authors: Chaudhary, Ujwal (Zenodo creator)"
+   },
+   {
+    "what": "dates",
+    "paper": "2021",
+    "deposit": "Zenodo record 2021",
+    "prior_deposit_snapshot": "Zenodo record 2021"
+   }
+  ],
+  "note": "same study and patients; paper is EEG-focused (TDM-only copy)"
+ },
+ "fields": [
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 4,
+    "file": "sub-* folders (4); participants.tsv rows 4"
+   },
+   "paper": {
+    "value": 4,
+    "quote": "A four days visit occurred with all four patients in CLIS.",
+    "location": "Materials and methods",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Materials and methods, paragraph 24 of text/nm000764__0.txt]",
+    "tdm_only": true
+   },
+   "verdict": "agree",
+   "note": "4 patients; the 10 healthy comparison subjects had EEG only and are not in this deposit"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "patients: amyotrophic lateral sclerosis in completely locked-in state (CLIS)",
+    "quote": "Four patients in CLIS were investigated in several experiments including resting state",
+    "location": "Methods",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Methods, paragraph 15 of text/nm000764__0.txt]",
+    "tdm_only": true
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "eeg.make",
+   "deposit": {
+    "value": "Brain Products",
+    "file": "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_eeg.json Manufacturer"
+   },
+   "paper": {
+    "value": "Brain Products",
+    "quote": "performed using BrainAmp device (Brain Products Inc, Gmbh, Munich, Germany)",
+    "location": "Materials and methods",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Materials and methods, paragraph 25 of text/nm000764__0.txt]",
+    "tdm_only": true
+   },
+   "verdict": "agree",
+   "note": "Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.",
+   "propose_overwrite": false
+  },
+  {
+   "fact": "eeg.model",
+   "deposit": {
+    "value": null,
+    "file": "EEG sidecars ManufacturersModelName"
+   },
+   "paper": {
+    "value": "BrainAmp",
+    "quote": "performed using BrainAmp device (Brain Products Inc, Gmbh, Munich, Germany)",
+    "location": "Materials and methods",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Materials and methods, paragraph 25 of text/nm000764__0.txt]",
+    "tdm_only": true
+   },
+   "verdict": "fill",
+   "note": "Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.",
+   "propose_overwrite": false
+  },
+  {
+   "fact": "eeg.sampling_rate_hz",
+   "deposit": {
+    "value": 500.0,
+    "file": "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_eeg.json SamplingFrequency"
+   },
+   "paper": {
+    "value": 500,
+    "quote": "Recordings were performed with a 500 Hz sampling rate referenced to FCz and grounded to Fpz.",
+    "location": "Materials and methods",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Materials and methods, paragraph 25 of text/nm000764__0.txt]",
+    "tdm_only": true
+   },
+   "verdict": "agree",
+   "note": "Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.",
+   "propose_overwrite": false
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Internal Review Board of the Medical Faculty of the University of Tubingen",
+   "quote": "The Internal Review Board of the Medical Faculty of the University of Tubingen approved the experiment reported in this study.",
+   "location": "Ethical approval",
+   "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Ethical approval, paragraph 27 of text/nm000764__0.txt]",
+   "tdm_only": true
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "informed consent by the patient or the legal representative, with permission to publish the data",
+   "quote": "The patient or the patients’ legal representative gave informed consent with permission to publish the data.",
+   "location": "Ethical approval",
+   "source": "https://api.elsevier.com/content/article/doi/10.1016/j.clinph.2021.01.013?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.clinph.2021.01.013; Ethical approval, paragraph 27 of text/nm000764__0.txt]",
+   "tdm_only": true
+  }
+ },
+ "name_check": {
+  "name": "fNIRS and EEG in completely locked-in ALS patients (Chaudhary 2021)",
+  "parsed": {
+   "surname": "Chaudhary",
+   "year": 2021
+  },
+  "document_first_author": "Majid Khalili‐Ardali",
+  "document_year": 2021,
+  "mismatches": [
+   {
+    "field": "first author",
+    "name": "Chaudhary",
+    "document": "Majid Khalili‐Ardali"
+   }
+  ]
+ },
+ "tdm_only_documents": {
+  "k": [
+   0
+  ],
+  "note": "text obtained through a publisher text-mining API: for matching only; the text is never shared; quotes from it are capped at 200 characters and carry tdm_only: true"
+ },
+ "recheck": {
+  "round": "2026-11-08 21:33 bounded stale round",
+  "inspection": "inspection record of this recheck (internal file, not part of this dataset)",
+  "root_actual": {
+   "subjects": 4,
+   "participant_rows": 4,
+   "modalities": {
+    "nirs": {
+     "recordings": 8,
+     "subjects": 4,
+     "values": {
+      "SamplingFrequency": {
+       "3.47222": 8
+      },
+      "Manufacturer": {
+       "\"NIRx Medizintechnik GmbH\"": 8
+      },
+      "ManufacturersModelName": {
+       "\"NIRSport 8x8 Tandem\"": 8
+      },
+      "NIRSChannelCount": {
+       "96": 8
+      },
+      "NIRSSourceOptodeCount": {
+       "16": 8
+      },
+      "NIRSDetectorOptodeCount": {
+       "16": 8
+      },
+      "TaskName": {
+       "\"BCI\"": 8
+      }
+     },
+     "examples": {
+      "SamplingFrequency": "sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.json",
+      "Manufacturer": "sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.json",
+      "ManufacturersModelName": "sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.json",
+      "NIRSChannelCount": "sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.json",
+      "NIRSSourceOptodeCount": "sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.json",
+      "NIRSDetectorOptodeCount": "sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.json",
+      "TaskName": "sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.json"
+     }
+    },
+    "eeg": {
+     "recordings": 8,
+     "subjects": 4,
+     "values": {
+      "SamplingFrequency": {
+       "500.0": 8
+      },
+      "Manufacturer": {
+       "\"Brain Products\"": 8
+      },
+      "EEGChannelCount": {
+       "7": 8
+      },
+      "EEGReference": {
+       "\"n/a\"": 8
+      },
+      "TaskName": {
+       "\"BCI\"": 8
+      }
+     },
+     "examples": {
+      "SamplingFrequency": "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_eeg.json",
+      "Manufacturer": "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_eeg.json",
+      "EEGChannelCount": "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_eeg.json",
+      "EEGReference": "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_eeg.json",
+      "TaskName": "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_eeg.json"
+     }
+    }
+   },
+   "nirs_wavelengths": [
+    760.0,
+    850.0
+   ],
+   "nirs_pairs": {
+    "48": 8
+   },
+   "nirs_channel_rows": {
+    "96": 8
+   },
+   "nirs_channel_files": 8,
+   "short_rows": {},
+   "coordsystems": [
+    {
+     "system": "Other",
+     "units": "n/a",
+     "description": "The source file stores no optode positions; optodes.tsv coordinates are n/a.",
+     "files": 6
+    }
+   ],
+   "subject_modality_coverage": {
+    "all_nirs_subjects_have_eeg": true
+   }
+  },
+  "source_maps": [
+   {
+    "file": "sourcedata/subject_map.tsv",
+    "rows": 4,
+    "sha256": "30bda6621fbf3596cdb064f5c7dac2eb619ed29378fc4ce0c6bf0aa724199700",
+    "old_map_rows": 4,
+    "old_pairs_unchanged": true
+   }
+  ],
+  "known_issues_and_gaps": [
+   {
+    "line": 54,
+    "text": "## Known gaps"
+   },
+   {
+    "line": 55,
+    "text": ""
+   },
+   {
+    "line": 56,
+    "text": "- no associated paper identified."
+   },
+   {
+    "line": 57,
+    "text": "- every NIRStar .wl1/.wl2 file ends with one extra line holding the single value -1.000000e+00 (end-of-recording trailer, not a sample); it is not converted."
+   },
+   {
+    "line": 58,
+    "text": "- nosatflags_wl*, .dat, .avg (NIRStar derived files) next to some recordings are not converted."
+   },
+   {
+    "line": 59,
+    "text": "- The EEG of the BCI blocks with fNIRS is included (section 'EEG (added to this copy)'); the other modalities and EEG-only recordings in the patient archives are outside this conversion."
+   },
+   {
+    "line": 60,
+    "text": "- BCI folder layout D<k>/NIRS/S<m>: D taken as session (day), S as run; their meaning is not stated beyond the folder names."
+   },
+   {
+    "line": 61,
+    "text": ""
+   }
+  ],
+  "notes": [
+   "Probable association stays probable:8paired BCI EEG files (7EEG+4EOG+2EMG),not the paper generalEEGmontage. GeneralFCzreference not proven for thissubset;no reference fill."
+  ],
+  "receipts": [],
+  "signals_read": false,
+  "other_ids_untouched": true,
+  "warning": "No modality header/device value is silently corrected from a paper; manufacturer defaults may be wrong, disagreements are documentary."
+ },
+ "_paperenrich": {
+  "written_by": "enrichment pipeline (paper/report match)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "tdm-only",
+  "quotes": "short (copy licence does not allow redistribution)",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

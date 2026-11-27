@@ -1,0 +1,28 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-04_ses-2_task-BCI_run-1_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+; <Size in data points>, <Channel number (0 = marker is related to all channels)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=New Segment,,1,1,0
+Mk2=Comment,ControlBox is not connected via USB,1,1,0
+Mk3=Stimulus,S  1,101549,1,0
+Mk4=Stimulus,S  2,102176,1,0
+Mk5=Stimulus,S  3,102780,1,0
+Mk6=Stimulus,S  4,103382,1,0
+Mk7=Stimulus,S  5,103984,1,0
+Mk8=Stimulus,S  6,104587,1,0
+Mk9=Stimulus,S  7,105188,1,0
+Mk10=Stimulus,S  8,105805,1,0
+Mk11=Stimulus,S  9,106431,1,0
+Mk12=Stimulus,S 10,107533,1,0
+Mk13=Stimulus,S 11,108191,1,0
+Mk14=Stimulus,S 12,108873,1,0
+Mk15=Stimulus,S 13,109498,1,0
+Mk16=Stimulus,S 14,110134,1,0
+Mk17=Stimulus,S 15,110771,1,0

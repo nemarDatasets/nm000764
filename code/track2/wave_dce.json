@@ -1,0 +1,133 @@
+{
+ "base": "ad1ceb6ca9c2e0955ce408153bd3d822177c7788",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "C": {
+   "base": "ad1ceb6ca9c2e0955ce408153bd3d822177c7788",
+   "json_sha256": "68f1c166fddf39654154d1c56f2e52bb521b736502ac6d6876541443415a3283",
+   "path": "<NEMAR_WORKSPACE>",
+   "ready_sha256": "bcc3f7b2f938ea67f63f09ee68b70b0016cf587b91c5d65a8477510f3f239faf"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 279,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "*",
+     "finding": "round 1: 0 code(s) with a stated meaning, unmapped 31. NIRx trigger codes 1-15 plus EEG annotations (Stimulus/S n, Comment/...) of the CLIS dataset (Zenodo 4501987/4501988, Chaudhary); the Zenodo record lists the experiments (SEP, AEP, resting, BCI, sleep) but no trigger codes, and no code table is in the deposit. The data descriptor article was not checked.",
+     "quote": "",
+     "source": "C/levels/nm000764.json (wave C round 1, no READY; snapshot C/c2/r1_snapshot)"
+    },
+    {
+     "code": "*",
+     "finding": "event_codes status paper_not_accessible; mapped 0; papers: 10.1016/j.clinph.2021.01.013 (not_accessible); 10.5281/zenodo.4501988 (oa_html)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000764.json (paper round, miner D)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "sub-01/ses-1/eeg/sub-01_ses-1_task-BCI_run-1_events.json",
+    "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_events.json",
+    "sub-04/ses-2/eeg/sub-04_ses-2_task-BCI_run-1_events.json",
+    "sub-04/ses-2/eeg/sub-04_ses-2_task-BCI_run-2_events.json",
+    "sub-09/ses-1/eeg/sub-09_ses-1_task-BCI_run-1_events.json",
+    "sub-09/ses-1/eeg/sub-09_ses-1_task-BCI_run-2_events.json",
+    "sub-17/ses-1/eeg/sub-17_ses-1_task-BCI_run-1_events.json",
+    "sub-17/ses-2/eeg/sub-17_ses-2_task-BCI_run-1_events.json",
+    "task-BCI_events.json"
+   ],
+   "n_levels": 31,
+   "payload_base": "ad1ceb6ca9c2e0955ce408153bd3d822177c7788",
+   "per_file": [
+    {
+     "codes_added": 31,
+     "file": "sub-01/ses-1/eeg/sub-01_ses-1_task-BCI_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 31,
+     "file": "sub-04/ses-1/eeg/sub-04_ses-1_task-BCI_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 31,
+     "file": "sub-04/ses-2/eeg/sub-04_ses-2_task-BCI_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 31,
+     "file": "sub-04/ses-2/eeg/sub-04_ses-2_task-BCI_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 31,
+     "file": "sub-09/ses-1/eeg/sub-09_ses-1_task-BCI_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 31,
+     "file": "sub-09/ses-1/eeg/sub-09_ses-1_task-BCI_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 31,
+     "file": "sub-17/ses-1/eeg/sub-17_ses-1_task-BCI_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 31,
+     "file": "sub-17/ses-2/eeg/sub-17_ses-2_task-BCI_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 31,
+     "file": "task-BCI_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "Comment/ControlBox is not connected via USB",
+    "Stimulus/S  1",
+    "Stimulus/S  2",
+    "Stimulus/S  3",
+    "Stimulus/S  4",
+    "Stimulus/S  5",
+    "Stimulus/S  6",
+    "Stimulus/S  7",
+    "Stimulus/S  8",
+    "Stimulus/S  9",
+    "Stimulus/S 10",
+    "Stimulus/S 11",
+    "Stimulus/S 12",
+    "Stimulus/S 13",
+    "Stimulus/S 14",
+    "Stimulus/S 15"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}

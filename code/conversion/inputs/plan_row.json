@@ -1,0 +1,18 @@
+{
+ "id": "zenodo_4501987",
+ "cid": "zenodo:4501987",
+ "decision": "convert",
+ "reason": "",
+ "family": "nirx",
+ "fam_order": "3",
+ "hours": "4.61",
+ "participants": "2",
+ "format": "nirx",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "3.03",
+ "n_files": "4",
+ "bids_compliant": "no",
+ "local_path": "<NEMAR_WORKSPACE>",
+ "title": "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome"
+}

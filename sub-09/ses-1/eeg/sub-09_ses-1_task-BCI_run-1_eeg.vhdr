@@ -1,0 +1,70 @@
+Brain Vision Data Exchange Header File Version 1.0
+; Data created by the Vision Recorder
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-09_ses-1_task-BCI_run-1_eeg.eeg
+MarkerFile=sub-09_ses-1_task-BCI_run-1_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=13
+; Sampling interval in microseconds
+SamplingInterval=2000
+
+[Binary Infos]
+BinaryFormat=INT_16
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=FFC3h,,0.5,µV
+Ch2=FCC3H,,0.5,µV
+Ch3=CCP3H,,0.5,µV
+Ch4=Cz,,0.5,µV
+Ch5=FFC4h,,0.5,µV
+Ch6=FCC4h,,0.5,µV
+Ch7=CCp4h,,0.5,µV
+Ch8=EOGU,,0.5,µV
+Ch9=EOGD,,0.5,µV
+Ch10=EOGL,,0.5,µV
+Ch11=EOGR,,0.5,µV
+Ch12=EMG1,,0.5,µV
+Ch13=EMG2,,0.5,µV
+
+[Comment]
+
+BrainVision Recorder Professional   -   V. 1.21.0303
+
+
+A m p l i f i e r  S e t u p
+============================
+Number of channels: 13
+Sampling Rate [Hz]: 500
+Sampling Interval [µS]: 2000
+
+Channels
+--------
+#     Name      Phys. Chn.    Resolution / Unit   Low Cutoff [s]   High Cutoff [Hz]   Notch [Hz]    Series Res. [kOhm] Gradient         Offset
+1     FFC3h       1                0.5 µV             10              250              Off                0                 
+2     FCC3H       2                0.5 µV             10              250              Off                0                 
+3     CCP3H       3                0.5 µV             10              250              Off                0                 
+4     Cz          4                0.5 µV             10              250              Off                0                 
+5     FFC4h       5                0.5 µV             10              250              Off                0                 
+6     FCC4h       6                0.5 µV             10              250              Off                0                 
+7     CCp4h       7                0.5 µV             10              250              Off                0                 
+8     EOGU        8                0.5 µV             10              250              Off                0                 
+9     EOGD        9                0.5 µV             10              250              Off                0                 
+10    EOGL        10               0.5 µV             10              250              Off                0                 
+11    EOGR        11               0.5 µV             10              250              Off                0                 
+12    EMG1        12               0.5 µV             10              250              Off                0                 
+13    EMG2        13               0.5 µV             10              250              Off                0                 
+
+S o f t w a r e  F i l t e r s
+==============================
+Disabled
+
+
+No impedance values available at 10:59:36!

@@ -1,0 +1,56 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-09_ses-1_task-BCI_run-1_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+; <Size in data points>, <Channel number (0 = marker is related to all channels)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=New Segment,,1,1,0
+Mk2=Comment,ControlBox is not connected via USB,1,1,0
+Mk3=Stimulus,S 14,223549,1,0
+Mk4=Stimulus,S  9,267693,1,0
+Mk5=Stimulus,S 11,272871,1,0
+Mk6=Stimulus,S  6,275496,1,0
+Mk7=Stimulus,S  8,276637,1,0
+Mk8=Stimulus,S  2,281760,1,0
+Mk9=Stimulus,S 10,282255,1,0
+Mk10=Stimulus,S  5,284893,1,0
+Mk11=Stimulus,S  4,285831,1,0
+Mk12=Stimulus,S  1,290957,1,0
+Mk13=Stimulus,S 10,291455,1,0
+Mk14=Stimulus,S  5,294081,1,0
+Mk15=Stimulus,S  4,295211,1,0
+Mk16=Stimulus,S  1,300339,1,0
+Mk17=Stimulus,S 11,300838,1,0
+Mk18=Stimulus,S  6,303470,1,0
+Mk19=Stimulus,S  8,304406,1,0
+Mk20=Stimulus,S  2,309535,1,0
+Mk21=Stimulus,S 10,310037,1,0
+Mk22=Stimulus,S  5,312666,1,0
+Mk23=Stimulus,S  4,313973,1,0
+Mk24=Stimulus,S  1,319105,1,0
+Mk25=Stimulus,S 11,319604,1,0
+Mk26=Stimulus,S  6,322234,1,0
+Mk27=Stimulus,S  8,323120,1,0
+Mk28=Stimulus,S  2,328246,1,0
+Mk29=Stimulus,S 10,328746,1,0
+Mk30=Stimulus,S  5,331376,1,0
+Mk31=Stimulus,S  4,333055,1,0
+Mk32=Stimulus,S  1,338185,1,0
+Mk33=Stimulus,S 11,338687,1,0
+Mk34=Stimulus,S  6,341319,1,0
+Mk35=Stimulus,S  8,342575,1,0
+Mk36=Stimulus,S  2,347706,1,0
+Mk37=Stimulus,S 10,348213,1,0
+Mk38=Stimulus,S  5,350847,1,0
+Mk39=Stimulus,S  4,351679,1,0
+Mk40=Stimulus,S  1,356812,1,0
+Mk41=Stimulus,S 11,357319,1,0
+Mk42=Stimulus,S  6,359955,1,0
+Mk43=Stimulus,S  8,361244,1,0
+Mk44=Stimulus,S  2,366387,1,0
+Mk45=Stimulus,S 15,367320,1,0

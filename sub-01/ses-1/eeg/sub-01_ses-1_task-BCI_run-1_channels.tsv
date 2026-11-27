@@ -1,0 +1,15 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+FFC3h	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
+FCC3H	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
+CCP3H	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
+Cz	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
+FFC4h	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
+FCC4h	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
+CCp4h	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
+EOGRU	EOG	µV	0.015915494309189534	250.0	ElectroOculoGram	500.0	good	n/a
+EOGRD	EOG	µV	0.015915494309189534	250.0	ElectroOculoGram	500.0	good	n/a
+EOGRR	EOG	µV	0.015915494309189534	250.0	ElectroOculoGram	500.0	good	n/a
+NA	MISC	µV	0.015915494309189534	250.0	Miscellaneous	500.0	good	n/a
+EOGLL	EOG	µV	0.015915494309189534	250.0	ElectroOculoGram	500.0	good	n/a
+EMG1	EMG	µV	0.015915494309189534	250.0	ElectroMyoGram	500.0	good	n/a
+EMG2	EMG	µV	0.015915494309189534	250.0	ElectroMyoGram	500.0	good	n/a

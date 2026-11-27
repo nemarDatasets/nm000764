@@ -1,0 +1,11 @@
+{
+  "TaskName": "BCI",
+  "SamplingFrequency": 3.47222,
+  "NIRSChannelCount": 96,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 774.432,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport 8x8 Tandem"
+}

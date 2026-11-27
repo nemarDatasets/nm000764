@@ -1,0 +1,90 @@
+# fNIRS, EEG, EOG and EMG during BCI sessions in completely locked-in patients with ALS (Chaudhary 2021)
+
+NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+
+## Original description (repository metadata, shortened)
+
+The dataset used for the psychophysiological assessment of four patients with amyotrophic lateral sclerosis (ALS) at advanced stages of the diseases with no means of communication, referred to as complete locked-in syndrome (CLIS). These datasets contain electroencephalogram (EEG), [...]
+
+## Source
+
+- Repository: zenodo (zenodo:4501987)
+- Dataset DOI: https://doi.org/10.5281/zenodo.4501988
+- URL: https://zenodo.org/record/4501987
+- Creators (repository metadata): Chaudhary, Ujwal
+- Publication year: 2021
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Candidate paper (census link possible, not confirmed): doi:10.1016/j.clinph.2021.01.013 (Neurophysiological aspects of the completely locked-in syndrome in patients with advanced amyotrophic lateral sclerosis)
+
+## Contents of this copy
+
+- Recordings converted: 8 of 8 selected (nirx files in the release); subjects: 4; total duration: 4.61 h.
+- fNIRS recording files found by the census, by format: {'nirx': 8}. Only the nirx files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'eeg': 42, 'vhdr': 42, 'vmrk': 42, 'mat': 30, 'ds_store': 27, 'nosatflags_wl2': 7, 'nosatflags_wl1': 7, 'pdf': 4}. They stay available from the source repository.
+- Tasks (BIDS task labels): BCI.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (NIRx .wl1/.wl2).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 768}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 4 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- Census value, population: clinical: amyotrophic lateral sclerosis (source: metadata text).
+
+## Conversion
+
+- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 8 of 8 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Notes from the readers: 1 trailing line(s) with another column count (end marker) dropped from .wl files; NIRx export: events from hdr; positions (probeInfo.mat) not converted.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 1770 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census: 1; 10; 11; 15; 2; 4; 5; 6; 8; 9; 14; 12.
+
+## Known gaps
+
+- no associated paper identified.
+- every NIRStar .wl1/.wl2 file ends with one extra line holding the single value -1.000000e+00 (end-of-recording trailer, not a sample); it is not converted.
+- nosatflags_wl*, .dat, .avg (NIRStar derived files) next to some recordings are not converted.
+- The EEG of the BCI blocks with fNIRS is included (section 'EEG (added to this copy)'); the other modalities and EEG-only recordings in the patient archives are outside this conversion.
+- BCI folder layout D<k>/NIRS/S<m>: D taken as session (day), S as run; their meaning is not stated beyond the folder names.
+
+## EEG (added to this copy)
+
+- The patient archives (P01, P04, P09, P17) hold BrainVision EEG recorded with the fNIRS during the BCI sessions (folder BCI/D<day>/EEG/S<block>, next to BCI/D<day>/NIRS/S<block>). The 8 EEG recordings of the BCI blocks that have an fNIRS recording in this copy (4 subjects) were added under sub-*/ses-*/eeg/ as task BCI with the session and run of the fNIRS file (day = session, block = run, as in the fNIRS conversion). Total duration 4.734 h; sampling rate 500.0 Hz.
+- Not added (34 recordings): EEG-only recordings of the archives (auditory and somatosensory evoked potentials, sleep, rest) and BCI blocks without an fNIRS recording in this copy. They stay in the source release.
+- The .eeg signal files are the release's bytes (checked for all 8 files); header and marker files were rewritten only for the BIDS file names and the 'New Segment' timestamps (the convention of this copy).
+- Channels (counts over all recordings): {'eeg': 56, 'emg': 16, 'eog': 32, 'misc': 6}; channels labelled EOG* and EMG* are typed EOG and EMG, a channel labelled NA is MISC, all others EEG. Units: microvolts as stated in the BrainVision headers (MNE reads volts). Median absolute EEG value per recording 23.0-58.0 microvolts; median absolute deviation from the channel median 16.5-54.0 microvolts; median sample-to-sample change 7.5-31.0 microvolts (first 60 s).
+- Events: the BrainVision markers of each recording (events.tsv). Sync with the fNIRS events of the same block ('Stimulus' markers against the fNIRS events.tsv onsets, one constant offset per run, tolerance 0.1 s or 1.5 fNIRS samples, whichever is larger): 7 shared, 1 none. Not shared: sub-04 ses-1 task-BCI run-1 (none: 36 of 82 events matched). Per-run numbers are in code/modalities/eeg_report.json.
+- PowerLineFrequency: from the EEG spectrum of each recording (50 vs 60 Hz peak; n/a where neither stands out; numbers in code/modalities/eeg_report.json); EEGReference: not stated in the release (n/a).
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/zenodo_4501987/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
+
+## Paper and verification
+
+- Paper: Majid Khalili‐Ardali (first author) (2021). Neurophysiological aspects of the completely locked-in syndrome in patients with advanced amyotrophic lateral sclerosis. Clinical Neurophysiology. https://doi.org/10.1016/j.clinph.2021.01.013
+- Association with this dataset: probable (data statement: no link to the Zenodo record found in the text; the Zenodo record (k 9) describes the same 4 CLIS patients, four-day visit, EEG/EOG/fNIRS, BCI a [...]; N: 4 patients in CLIS (plus 10 healthy EEG controls) / deposit Current exact main: 4 subjects; nirs8, eeg8; task: simultaneous EEG and fNIRS recordings in a BCI experiment on two days / deposit Current tasks {"BCI": 8}; device: EEG BrainAmp only; fNIRS device not described / deposit Current NIRS metadata: {"Manufacturer": {"NIRx Medizintechnik GmbH": 8}, "ManufacturersModelName [...]; authors: Khalili-Ardali M. et al. (Clin Neurophysiol 2021), Tuebingen group / deposit Authors: Chaudhary, Ujwal (Zenodo creator)).
+- Checked against this deposit at commit f09d3df1c2bd (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
+- Agrees (3): participants.n (4); eeg.make (Brain Products); eeg.sampling_rate_hz (500).
+- Filled in from the paper (2): EthicsApprovals = The Internal Review Board of the Medical Faculty of the University of Tubingen approved the experiment reported in this [...] in dataset_description.json (doi:10.1016/j.clinph.2021.01.013, Ethical approval, paragraph 27); ReferencesAndLinks = https://doi.org/10.1016/j.clinph.2021.01.013 in dataset_description.json (the paper).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): participants.population (patients: amyotrophic lateral sclerosis in completely locked-in state (CLIS)); eeg.model (BrainAmp).
+- Disagrees (0): nothing.
+- Ethics (paper): "The Internal Review Board of the Medical Faculty of the University of Tubingen approved the experiment reported in this study." (doi:10.1016/j.clinph.2021.01.013, Ethical approval, paragraph 27); consent: "The patient or the patients’ legal representative gave informed consent with permission to publish the data.".
+
+## Privacy / sourcedata note
+Raw vendor archives under `sourcedata/` (and auxiliary QC PNG plots) were omitted from this public NEMAR release to ensure zero participant names, free-text identifiers, or raw recording timestamps remain in the repository. All BIDS neural recordings are preserved; original source files remain available at the upstream DOI listed in `SourceDatasets`.

@@ -1,0 +1,92 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "title": "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome (fNIRS)",
+  "description": "This dataset contains simultaneous fNIRS and EEG/EOG/EMG recordings acquired during brain-computer interface (BCI) sessions in four patients with advanced amyotrophic lateral sclerosis in the completely locked-in state (CLIS). It is a BIDS-NIRS (SNIRF) conversion of a public Zenodo release, covering 8 fNIRS recordings and the matching BrainVision EEG recordings. The data support psychophysiological assessment of patients who have no means of communication.",
+  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm (raw continuous-wave intensity) and converted from NIRx files to SNIRF. EEG, EOG and EMG were recorded with BrainVision at 500 Hz during BCI blocks across multiple days (day = session, block = run). No signals were filtered or resampled during conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "authors": {
+    "Chaudhary, Ujwal": {}
+  },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EOG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "Amyotrophic Lateral Sclerosis",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
+    },
+    {
+      "term": "completely locked-in syndrome"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.4501988",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000764",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000764",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.clinph.2021.01.013",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg",
+    "nirs"
+  ],
+  "sizes": [
+    "3.09 GB (21 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".yml",
+    ".zip"
+  ],
+  "source_hash": "4d3a6b1f2527cc8c207beeaef9151f5f2ad1607366d06dc8d1f2baa32f7ed10b"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "zenodo_4501987",
+  "cid": "zenodo:4501987",
+  "format": "nirx",
+  "n_selected": 8,
+  "n_ok": 8,
+  "n_fail": 0,
+  "subjects": 4,
+  "hours": 4.61,
+  "rt_all": true,
+  "converter_commit": "ee5138b20f"
+}

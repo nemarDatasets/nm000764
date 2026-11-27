@@ -1,0 +1,45 @@
+1.0.11
+  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+
+1.0.10
+  - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+
+1.0.9
+  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+
+1.0.8
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
+1.0.7
+  - Name changed to "fNIRS, EEG, EOG and EMG during BCI sessions in completely locked-in patients with ALS (Chaudhary 2021)" (was "fNIRS and EEG in completely locked-in ALS patients (Chaudhary 2021)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
+1.0.6
+  - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
+
+1.0.5
+  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - 9 events.json file(s): Levels of the "trial_type" column added (279 code(s)); existing Levels kept.
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+
+1.0.4
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit f09d3df1c2bd; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - No copy of the paper added: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
+  - dataset_description.json: EthicsApprovals added (only fields that were missing); the paper DOI appended to ReferencesAndLinks.
+
+1.0.3
+  - Added EEG: 8 BrainVision recordings of the BCI blocks that have fNIRS (4 subjects) under sub-*/ses-*/eeg/, copied from the patient archives with marker timestamps by this copy's convention; events from the BrainVision markers; code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
+1.0.2
+  - sourcedata/zenodo_4501987/ unchanged (4 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS and EEG in completely locked-in ALS patients (Chaudhary 2021)" (was "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome (fNIRS)").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
+1.0.1
+  - sourcedata/ added: the original release files exactly as downloaded (4 files, 3,034,256,141 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot ee5138b20f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - code/qc/ added: unit check OK; channel layout VARIES, 0 outlier recordings.
+
+1.0.0
+  - Initial private NEMAR copy.

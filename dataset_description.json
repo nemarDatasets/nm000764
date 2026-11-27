@@ -1,0 +1,40 @@
+{
+  "Name": "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome (fNIRS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Chaudhary, Ujwal"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.4501988",
+    "https://zenodo.org/record/4501987",
+    "https://doi.org/10.1016/j.clinph.2021.01.013"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ee5138b20f",
+      "CodeURL": "https://github.com/nemarDatasets/nm000764/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    },
+    {
+      "Name": "fnirs_modal modality complement (ieeg-discovery-agent, scripts/fnirs_modal)",
+      "Version": "439e3f3de7",
+      "CodeURL": "https://github.com/eegdash/ieeg-discovery-agent/tree/fnirs-modal-1108/scripts/fnirs_modal",
+      "Description": "Adds the EEG recordings of the same public release to this NEMAR deposit (BIDS 1.10 datatypes; fNIRS files unchanged)."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.4501988",
+      "URL": "https://zenodo.org/record/4501987"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "DatasetVersion": "1.0.3",
+  "EthicsApprovals": [
+    "The Internal Review Board of the Medical Faculty of the University of Tubingen approved the experiment reported in this study."
+  ],
+  "Version": "1.0.11"
+}

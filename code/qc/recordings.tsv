@@ -1,0 +1,9 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-01/ses-1/nirs/sub-01_ses-1_task-BCI_run-1_nirs.snirf	01	96	f68d7f6b2f50	0.922936	n/a	0.0	6.25	0.0	-2.18118	0.2	n/a	-0.22
+sub-04/ses-1/nirs/sub-04_ses-1_task-BCI_run-1_nirs.snirf	04	96	f68d7f6b2f50	0.913205	n/a	0.0	0.0	0.0	-2.6492	0.07	n/a	-1.45
+sub-04/ses-2/nirs/sub-04_ses-2_task-BCI_run-1_nirs.snirf	04	96	f68d7f6b2f50	0.903783	n/a	0.0	0.0	0.0	-2.55209	-0.07	n/a	-1.2
+sub-04/ses-2/nirs/sub-04_ses-2_task-BCI_run-2_nirs.snirf	04	96	f68d7f6b2f50	0.863763	n/a	0.0	0.0	0.0	-2.41516	-0.63	n/a	-0.84
+sub-09/ses-1/nirs/sub-09_ses-1_task-BCI_run-1_nirs.snirf	09	96	87328827a246	0.779819	n/a	0.0	0.0	0.0	-1.90104	-1.8	n/a	0.51
+sub-09/ses-1/nirs/sub-09_ses-1_task-BCI_run-2_nirs.snirf	09	96	87328827a246	0.763749	n/a	0.0	0.0	0.0	-2.01007	-2.03	n/a	0.22
+sub-17/ses-1/nirs/sub-17_ses-1_task-BCI_run-1_nirs.snirf	17	96	f68d7f6b2f50	0.974851	n/a	0.0	0.0	0.0	-1.45329	0.93	n/a	1.69
+sub-17/ses-2/nirs/sub-17_ses-2_task-BCI_run-1_nirs.snirf	17	96	f68d7f6b2f50	0.959937	n/a	0.0	0.0	0.0	-1.97147	0.72	n/a	0.33

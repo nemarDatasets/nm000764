@@ -1,0 +1,714 @@
+{
+ "modality": "EEG",
+ "date_policy": "unknown",
+ "line_noise_decision": {
+  "per_recording_detected": {
+   "50": 8
+  }
+ },
+ "skipped": [
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P01.zip!P01/AEPLG/S1/P01_AEPLG_S1.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P01.zip!P01/Rest/D1/EC/P01_Rest_D1_EC.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P01.zip!P01/Rest/D1/EO/P01_Rest_D1_EO.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P01.zip!P01/Rest/D2/EC/P01_Rest_D2_EC.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P01.zip!P01/Rest/D2/EO/P01_Rest_D2_EO.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P01.zip!P01/SEP/P01_SEP.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P01.zip!P01/Sleep/N1/P01_Sleep_N1.vhdr"
+  },
+  {
+   "reason": "BCI EEG block without an fNIRS recording of the same day/block in the deposit",
+   "source": "P04.zip!P04/BCI/D1/EEG/S2/P04_BCI_D1_S2.vhdr"
+  },
+  {
+   "reason": "BCI EEG block without an fNIRS recording of the same day/block in the deposit",
+   "source": "P04.zip!P04/BCI/D1/EEG/S3/P04_BCI_D1_S3.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P04.zip!P04/Rest/D1/EC/P04_Rest_D1_EC.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P04.zip!P04/Rest/D1/EO/P04_Rest_D1_EO.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P04.zip!P04/Rest/D2/EC/P04_Rest_D2_EC.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P04.zip!P04/Rest/D2/EO/P04_Rest_D2_EO.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P04.zip!P04/SEP/P04_SEP.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P04.zip!P04/Sleep/N1/P04_Sleep_N1.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P04.zip!P04/Sleep/N2/P04_Sleep_N2.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P09.zip!P09/AEPLG/S1/P09_AEPLG_S1.vhdr"
+  },
+  {
+   "reason": "BCI EEG block without an fNIRS recording of the same day/block in the deposit",
+   "source": "P09.zip!P09/BCI/D2/EEG/S1/P09_BCI_D2_S1.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P09.zip!P09/Rest/D1/EC/P09_Rest_D1_EC.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P09.zip!P09/Rest/D1/EO/P09_Rest_D1_EO.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P09.zip!P09/Rest/D2/EC/P09_Rest_D2_EC.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P09.zip!P09/Rest/D2/EO/P09_Rest_D2_EO.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P09.zip!P09/SEP/P09_SEP.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P09.zip!P09/Sleep/N1/P09_Sleep_N1.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P09.zip!P09/Sleep/N2/P09_Sleep_N2.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/AEPLG/S1/P17_AEPLG_S1.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/AEPLG/S2/P17_AEPLG_S2.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/Rest/D1/EC/P17_Rest_D1_EC.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/Rest/D1/EO/P17_Rest_D1_EO.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/Rest/D2/EC/P17_Rest_D2_EC.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/Rest/D2/EO/P17_Rest_D2_EO.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/SEP/P17_SEP.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/Sleep/N1/P17_Sleep_N1.vhdr"
+  },
+  {
+   "reason": "EEG-only recording (AEP, SEP, sleep or rest): no fNIRS recording of this task in the deposit",
+   "source": "P17.zip!P17/Sleep/N2/P17_Sleep_N2.vhdr"
+  }
+ ],
+ "summary": {
+  "n": 8,
+  "subjects": 4,
+  "sync": {
+   "shared": 7,
+   "none": 1
+  },
+  "types": {
+   "eeg": 56,
+   "emg": 16,
+   "eog": 32,
+   "misc": 6
+  },
+  "hours": 4.734,
+  "eeg_median_abs_uV_range": [
+   23.0,
+   58.0
+  ],
+  "eeg_median_abs_dev_uV_range": [
+   16.5,
+   54.0
+  ],
+  "eeg_median_abs_diff_uV_range": [
+   7.5,
+   31.0
+  ],
+  "copies_equal": 8,
+  "sfreqs": [
+   500.0
+  ]
+ },
+ "items": [
+  {
+   "sub": "01",
+   "ses": "1",
+   "task": "BCI",
+   "run": "1",
+   "n_events": 330,
+   "duration_s": 2989.34,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 23.5,
+     "p5_uV": -37.0,
+     "p95_uV": 59.5,
+     "median_abs_dev_uV": 18.0,
+     "median_abs_diff_uV": 7.5
+    },
+    "emg": {
+     "median_abs_uV": 50.0,
+     "p5_uV": 11.0,
+     "p95_uV": 93.0,
+     "median_abs_dev_uV": 15.5,
+     "median_abs_diff_uV": 1.5
+    },
+    "eog": {
+     "median_abs_uV": 32.5,
+     "p5_uV": -22.5,
+     "p95_uV": 83.5,
+     "median_abs_dev_uV": 17.5,
+     "median_abs_diff_uV": 2.5
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 7005.04,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 329,
+    "n_b": 328,
+    "tol_s": 0.4320002764801769,
+    "matched": 328,
+    "offset_s": -424.5439,
+    "drift_ppm": -9.8,
+    "fit_offset_s": -424.5324,
+    "resid_ms_median": 75.53,
+    "resid_ms_max": 150.19,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-01_ses-1_task-BCI_run-1_channels.tsv",
+    "sub-01_ses-1_task-BCI_run-1_eeg.eeg",
+    "sub-01_ses-1_task-BCI_run-1_eeg.json",
+    "sub-01_ses-1_task-BCI_run-1_eeg.vhdr",
+    "sub-01_ses-1_task-BCI_run-1_eeg.vmrk",
+    "sub-01_ses-1_task-BCI_run-1_events.json",
+    "sub-01_ses-1_task-BCI_run-1_events.tsv"
+   ],
+   "source": "P01.zip!P01/BCI/D1/EEG/S1/P01_BCI_D1_S1.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 1494670,
+   "channel_types": {
+    "eeg": 7,
+    "emg": 2,
+    "eog": 4,
+    "misc": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "04",
+   "ses": "1",
+   "task": "BCI",
+   "run": "1",
+   "n_events": 83,
+   "duration_s": 458.34,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 58.0,
+     "p5_uV": -32.5,
+     "p95_uV": 205.5,
+     "median_abs_dev_uV": 38.5,
+     "median_abs_diff_uV": 24.5
+    },
+    "emg": {
+     "median_abs_uV": 62.0,
+     "p5_uV": 8.5,
+     "p95_uV": 3748.0,
+     "median_abs_dev_uV": 54.5,
+     "median_abs_diff_uV": 6.0
+    },
+    "eog": {
+     "median_abs_uV": 32.0,
+     "p5_uV": -12.0,
+     "p95_uV": 134.0,
+     "median_abs_dev_uV": 14.5,
+     "median_abs_diff_uV": 6.0
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 41073.87,
+     "ratio_60": 1.01
+    }
+   },
+   "sync": {
+    "n_a": 82,
+    "n_b": 82,
+    "tol_s": 0.4320002764801769,
+    "matched": 36,
+    "offset_s": -64.8,
+    "drift_ppm": -35.1,
+    "fit_offset_s": -64.7646,
+    "resid_ms_median": 214.66,
+    "resid_ms_max": 440.97,
+    "verdict": "none"
+   },
+   "files": [
+    "sub-04_ses-1_task-BCI_run-1_channels.tsv",
+    "sub-04_ses-1_task-BCI_run-1_eeg.eeg",
+    "sub-04_ses-1_task-BCI_run-1_eeg.json",
+    "sub-04_ses-1_task-BCI_run-1_eeg.vhdr",
+    "sub-04_ses-1_task-BCI_run-1_eeg.vmrk",
+    "sub-04_ses-1_task-BCI_run-1_events.json",
+    "sub-04_ses-1_task-BCI_run-1_events.tsv"
+   ],
+   "source": "P04.zip!P04/BCI/D1/EEG/S1/P04_BCI_D1_S1.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 229170,
+   "channel_types": {
+    "eeg": 7,
+    "emg": 2,
+    "eog": 4,
+    "misc": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "04",
+   "ses": "2",
+   "task": "BCI",
+   "run": "1",
+   "n_events": 16,
+   "duration_s": 369.54,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 57.5,
+     "p5_uV": -150.5,
+     "p95_uV": 122.5,
+     "median_abs_dev_uV": 54.0,
+     "median_abs_diff_uV": 31.0
+    },
+    "emg": {
+     "median_abs_uV": 17.5,
+     "p5_uV": -38.0,
+     "p95_uV": 37.5,
+     "median_abs_dev_uV": 16.0,
+     "median_abs_diff_uV": 4.0
+    },
+    "eog": {
+     "median_abs_uV": 25.0,
+     "p5_uV": -48.5,
+     "p95_uV": 57.0,
+     "median_abs_dev_uV": 18.5,
+     "median_abs_diff_uV": 4.5
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 173046.1,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 15,
+    "n_b": 15,
+    "tol_s": 0.4320002764801769,
+    "matched": 15,
+    "offset_s": -21.63,
+    "drift_ppm": 836.7,
+    "fit_offset_s": -21.8099,
+    "resid_ms_median": 63.17,
+    "resid_ms_max": 119.1,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-04_ses-2_task-BCI_run-1_channels.tsv",
+    "sub-04_ses-2_task-BCI_run-1_eeg.eeg",
+    "sub-04_ses-2_task-BCI_run-1_eeg.json",
+    "sub-04_ses-2_task-BCI_run-1_eeg.vhdr",
+    "sub-04_ses-2_task-BCI_run-1_eeg.vmrk",
+    "sub-04_ses-2_task-BCI_run-1_events.json",
+    "sub-04_ses-2_task-BCI_run-1_events.tsv"
+   ],
+   "source": "P04.zip!P04/BCI/D2/EEG/S1/P04_BCI_D2_S1.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 184770,
+   "channel_types": {
+    "eeg": 7,
+    "emg": 2,
+    "eog": 4,
+    "misc": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "04",
+   "ses": "2",
+   "task": "BCI",
+   "run": "2",
+   "n_events": 347,
+   "duration_s": 2544.82,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 55.0,
+     "p5_uV": -120.5,
+     "p95_uV": 126.0,
+     "median_abs_dev_uV": 51.0,
+     "median_abs_diff_uV": 29.0
+    },
+    "emg": {
+     "median_abs_uV": 14.0,
+     "p5_uV": -31.0,
+     "p95_uV": 49.0,
+     "median_abs_dev_uV": 13.5,
+     "median_abs_diff_uV": 3.5
+    },
+    "eog": {
+     "median_abs_uV": 28.0,
+     "p5_uV": -36.5,
+     "p95_uV": 73.5,
+     "median_abs_dev_uV": 21.0,
+     "median_abs_diff_uV": 5.0
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 137159.06,
+     "ratio_60": 1.01
+    }
+   },
+   "sync": {
+    "n_a": 346,
+    "n_b": 345,
+    "tol_s": 0.4320002764801769,
+    "matched": 345,
+    "offset_s": 29.508,
+    "drift_ppm": 7.8,
+    "fit_offset_s": 29.4928,
+    "resid_ms_median": 74.61,
+    "resid_ms_max": 151.32,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-04_ses-2_task-BCI_run-2_channels.tsv",
+    "sub-04_ses-2_task-BCI_run-2_eeg.eeg",
+    "sub-04_ses-2_task-BCI_run-2_eeg.json",
+    "sub-04_ses-2_task-BCI_run-2_eeg.vhdr",
+    "sub-04_ses-2_task-BCI_run-2_eeg.vmrk",
+    "sub-04_ses-2_task-BCI_run-2_events.json",
+    "sub-04_ses-2_task-BCI_run-2_events.tsv"
+   ],
+   "source": "P04.zip!P04/BCI/D2/EEG/S2/P04_BCI_D2_S2.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 1272410,
+   "channel_types": {
+    "eeg": 7,
+    "emg": 2,
+    "eog": 4,
+    "misc": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "09",
+   "ses": "1",
+   "task": "BCI",
+   "run": "1",
+   "n_events": 44,
+   "duration_s": 751.04,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 55.0,
+     "p5_uV": -24.025,
+     "p95_uV": 147.5,
+     "median_abs_dev_uV": 29.5,
+     "median_abs_diff_uV": 19.0
+    },
+    "emg": {
+     "median_abs_uV": 13.0,
+     "p5_uV": 8.5,
+     "p95_uV": 69.5,
+     "median_abs_dev_uV": 2.5,
+     "median_abs_diff_uV": 1.0
+    },
+    "eog": {
+     "median_abs_uV": 39.5,
+     "p5_uV": -10.0,
+     "p95_uV": 99.5,
+     "median_abs_dev_uV": 19.5,
+     "median_abs_diff_uV": 8.0
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 1184.66,
+     "ratio_60": 1.22
+    }
+   },
+   "sync": {
+    "n_a": 43,
+    "n_b": 43,
+    "tol_s": 0.4320002764801769,
+    "matched": 43,
+    "offset_s": 16.644,
+    "drift_ppm": -60.2,
+    "fit_offset_s": 16.6798,
+    "resid_ms_median": 68.88,
+    "resid_ms_max": 141.01,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-09_ses-1_task-BCI_run-1_channels.tsv",
+    "sub-09_ses-1_task-BCI_run-1_eeg.eeg",
+    "sub-09_ses-1_task-BCI_run-1_eeg.json",
+    "sub-09_ses-1_task-BCI_run-1_eeg.vhdr",
+    "sub-09_ses-1_task-BCI_run-1_eeg.vmrk",
+    "sub-09_ses-1_task-BCI_run-1_events.json",
+    "sub-09_ses-1_task-BCI_run-1_events.tsv"
+   ],
+   "source": "P09.zip!P09/BCI/D1/EEG/S1/P09_BCI_D1_S1.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 375520,
+   "channel_types": {
+    "eeg": 7,
+    "emg": 2,
+    "eog": 4
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "09",
+   "ses": "1",
+   "task": "BCI",
+   "run": "2",
+   "n_events": 383,
+   "duration_s": 3742.38,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 37.5,
+     "p5_uV": -59.5,
+     "p95_uV": 208.0,
+     "median_abs_dev_uV": 31.5,
+     "median_abs_diff_uV": 18.0
+    },
+    "emg": {
+     "median_abs_uV": 16.5,
+     "p5_uV": -1.5,
+     "p95_uV": 34.5,
+     "median_abs_dev_uV": 2.0,
+     "median_abs_diff_uV": 1.0
+    },
+    "eog": {
+     "median_abs_uV": 32.5,
+     "p5_uV": -31.0,
+     "p95_uV": 79.5,
+     "median_abs_dev_uV": 22.5,
+     "median_abs_diff_uV": 8.5
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 497.77,
+     "ratio_60": 1.17
+    }
+   },
+   "sync": {
+    "n_a": 382,
+    "n_b": 382,
+    "tol_s": 0.4320002764801769,
+    "matched": 382,
+    "offset_s": 33.0081,
+    "drift_ppm": -113.3,
+    "fit_offset_s": 33.1752,
+    "resid_ms_median": 80.17,
+    "resid_ms_max": 147.28,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-09_ses-1_task-BCI_run-2_channels.tsv",
+    "sub-09_ses-1_task-BCI_run-2_eeg.eeg",
+    "sub-09_ses-1_task-BCI_run-2_eeg.json",
+    "sub-09_ses-1_task-BCI_run-2_eeg.vhdr",
+    "sub-09_ses-1_task-BCI_run-2_eeg.vmrk",
+    "sub-09_ses-1_task-BCI_run-2_events.json",
+    "sub-09_ses-1_task-BCI_run-2_events.tsv"
+   ],
+   "source": "P09.zip!P09/BCI/D1/EEG/S2/P09_BCI_D1_S2.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 1871190,
+   "channel_types": {
+    "eeg": 7,
+    "emg": 2,
+    "eog": 4
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "17",
+   "ses": "1",
+   "task": "BCI",
+   "run": "1",
+   "n_events": 330,
+   "duration_s": 4662.28,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 28.0,
+     "p5_uV": -69.5,
+     "p95_uV": 68.5,
+     "median_abs_dev_uV": 25.5,
+     "median_abs_diff_uV": 14.5
+    },
+    "emg": {
+     "median_abs_uV": 15.0,
+     "p5_uV": -18.5,
+     "p95_uV": 54.5,
+     "median_abs_dev_uV": 10.5,
+     "median_abs_diff_uV": 2.0
+    },
+    "eog": {
+     "median_abs_uV": 86.0,
+     "p5_uV": -121.0,
+     "p95_uV": 193.0,
+     "median_abs_dev_uV": 48.5,
+     "median_abs_diff_uV": 9.0
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 56529.95,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 329,
+    "n_b": 329,
+    "tol_s": 0.4320002764801769,
+    "matched": 329,
+    "offset_s": -16.3998,
+    "drift_ppm": -5.5,
+    "fit_offset_s": -16.3917,
+    "resid_ms_median": 72.01,
+    "resid_ms_max": 158.86,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-17_ses-1_task-BCI_run-1_channels.tsv",
+    "sub-17_ses-1_task-BCI_run-1_eeg.eeg",
+    "sub-17_ses-1_task-BCI_run-1_eeg.json",
+    "sub-17_ses-1_task-BCI_run-1_eeg.vhdr",
+    "sub-17_ses-1_task-BCI_run-1_eeg.vmrk",
+    "sub-17_ses-1_task-BCI_run-1_events.json",
+    "sub-17_ses-1_task-BCI_run-1_events.tsv"
+   ],
+   "source": "P17.zip!P17/BCI/D1/EEG/S1/P17_BCI_D1_S1.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2331140,
+   "channel_types": {
+    "eeg": 7,
+    "emg": 2,
+    "eog": 4,
+    "misc": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "17",
+   "ses": "2",
+   "task": "BCI",
+   "run": "1",
+   "n_events": 247,
+   "duration_s": 1526.1,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 23.0,
+     "p5_uV": -83.5,
+     "p95_uV": 45.5,
+     "median_abs_dev_uV": 16.5,
+     "median_abs_diff_uV": 8.0
+    },
+    "emg": {
+     "median_abs_uV": 10.0,
+     "p5_uV": -22.0,
+     "p95_uV": 34.0,
+     "median_abs_dev_uV": 10.0,
+     "median_abs_diff_uV": 8.5
+    },
+    "eog": {
+     "median_abs_uV": 52.0,
+     "p5_uV": -100.5,
+     "p95_uV": 141.0,
+     "median_abs_dev_uV": 40.0,
+     "median_abs_diff_uV": 8.0
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 475.24,
+     "ratio_60": 0.95
+    }
+   },
+   "sync": {
+    "n_a": 246,
+    "n_b": 246,
+    "tol_s": 0.4320002764801769,
+    "matched": 246,
+    "offset_s": -19.2159,
+    "drift_ppm": -25.3,
+    "fit_offset_s": -19.2025,
+    "resid_ms_median": 81.77,
+    "resid_ms_max": 151.82,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-17_ses-2_task-BCI_run-1_channels.tsv",
+    "sub-17_ses-2_task-BCI_run-1_eeg.eeg",
+    "sub-17_ses-2_task-BCI_run-1_eeg.json",
+    "sub-17_ses-2_task-BCI_run-1_eeg.vhdr",
+    "sub-17_ses-2_task-BCI_run-1_eeg.vmrk",
+    "sub-17_ses-2_task-BCI_run-1_events.json",
+    "sub-17_ses-2_task-BCI_run-1_events.tsv"
+   ],
+   "source": "P17.zip!P17/BCI/D2/EEG/S1/P17_BCI_D2_S1.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 763050,
+   "channel_types": {
+    "eeg": 7,
+    "emg": 2,
+    "eog": 4,
+    "misc": 1
+   },
+   "copy_data_bytes_equal": true
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+REVIEW PASS (code-review-expert review on the current tree, coordinator 2026-11-05T05:14:20Z)
+review: R6/reviews/zenodo_4501987.md (VERDICT: PASS, P2/P3 follow-ups only)

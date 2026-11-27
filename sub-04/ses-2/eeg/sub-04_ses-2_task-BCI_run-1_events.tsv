@@ -1,0 +1,17 @@
+onset	duration	trial_type	value	sample
+0.0	0.002	Comment/ControlBox is not connected via USB	1	0
+203.096	0.002	Stimulus/S  1	2	101548
+204.35	0.002	Stimulus/S  2	3	102175
+205.558	0.002	Stimulus/S  3	4	102779
+206.762	0.002	Stimulus/S  4	5	103381
+207.966	0.002	Stimulus/S  5	6	103983
+209.172	0.002	Stimulus/S  6	7	104586
+210.374	0.002	Stimulus/S  7	8	105187
+211.608	0.002	Stimulus/S  8	9	105804
+212.86	0.002	Stimulus/S  9	10	106430
+215.064	0.002	Stimulus/S 10	11	107532
+216.38	0.002	Stimulus/S 11	12	108190
+217.744	0.002	Stimulus/S 12	13	108872
+218.994	0.002	Stimulus/S 13	14	109497
+220.266	0.002	Stimulus/S 14	15	110133
+221.54	0.002	Stimulus/S 15	16	110770
