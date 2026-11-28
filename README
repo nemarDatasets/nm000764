@@ -37,7 +37,6 @@ The dataset used for the psychophysiological assessment of four patients with am
 - NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 8 of 8 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: 1 trailing line(s) with another column count (end marker) dropped from .wl files; NIRx export: events from hdr; positions (probeInfo.mat) not converted.
 
 ## Optode positions
@@ -88,3 +87,6 @@ The dataset used for the psychophysiological assessment of four patients with am
 
 ## Privacy / sourcedata note
 Raw vendor archives under `sourcedata/` (and auxiliary QC PNG plots) were omitted from this public NEMAR release to ensure zero participant names, free-text identifiers, or raw recording timestamps remain in the repository. All BIDS neural recordings are preserved; original source files remain available at the upstream DOI listed in `SourceDatasets`.
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 8 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
