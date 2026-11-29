@@ -1,4 +1,6 @@
-# fNIRS, EEG, EOG and EMG during BCI sessions in completely locked-in patients with ALS (Chaudhary 2021)
+# A Dataset of neurophysiological measurements of patients with completely locked-In syndrome
+
+In short: fNIRS, EEG, EOG and EMG during BCI sessions in completely locked-in patients with ALS (Chaudhary 2021).
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
