@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome (fNIRS)",
-  "description": "Simultaneous fNIRS and EEG/EOG/EMG recordings acquired during brain-computer interface (BCI) sessions in four patients with amyotrophic lateral sclerosis in the completely locked-in state (CLIS), who have no means of communication. Data were collected over multiple days with NIRx fNIRS and BrainVision EEG and are converted to BIDS-NIRS (SNIRF) with accompanying EEG. The dataset supports psychophysiological assessment of CLIS.",
-  "methods_description": "fNIRS was recorded with a NIRx system (760 and 850 nm, continuous-wave intensity) alongside BrainVision EEG, EOG and EMG sampled at 500 Hz during BCI blocks across sessions (days). NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "title": "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome",
+  "description": "Multimodal neurophysiological recordings from four patients with amyotrophic lateral sclerosis in the completely locked-in state (CLIS), who have no means of communication. The dataset contains simultaneous fNIRS (NIRx, 760/850 nm) and EEG, EOG and EMG recorded during brain-computer interface (BCI) sessions. This copy is a BIDS 1.10 conversion (SNIRF and BrainVision) of the public Zenodo release.",
+  "methods_description": "fNIRS was recorded with a NIRx system (760 and 850 nm, continuous-wave intensity) simultaneously with BrainVision EEG, EOG and EMG sampled at 500 Hz during BCI blocks. Sessions correspond to recording days and runs to blocks. NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,40 +11,9 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "EOG"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "Amyotrophic Lateral Sclerosis",
+      "term": "Electrooculography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
-    },
-    {
-      "term": "Locked-In Syndrome",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011782"
-    },
-    {
-      "term": "completely locked-in syndrome"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004588"
     }
   ],
   "related_identifiers": [
@@ -76,7 +45,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.09 GB (21 files)"
+    "3.13 GB (29 files)"
   ],
   "formats": [
     ".eeg",
@@ -91,5 +60,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a398a7113dd2044911ec2c7b52f285bf671634a9922550c2011cfcb06b0442f8"
+  "source_hash": "f15cba7b5ac378b0c9b1bd56ee6c58f561a2d76ac687d7c7ba10c0c844f9683d"
 }
