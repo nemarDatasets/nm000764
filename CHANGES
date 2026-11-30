@@ -1,3 +1,10 @@
+1.0.14 2026-11-30
+  - README and code/README: sourcedata/ is stated as not included (the README listed sourcedata/zenodo_4501987/, which is not in this copy).
+  - README: participants, sessions, recordings, data types, formats, channel counts and sampling rates stated as counted from the files (4 participants, 6 sessions, 8 fNIRS SNIRF and 8 EEG BrainVision recordings).
+  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name set to "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome", the title of the upstream record 10.5281/zenodo.4501988 as its registry gives it (was "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome (fNIRS)"); README title set to match.

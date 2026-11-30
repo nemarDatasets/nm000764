@@ -32,9 +32,9 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.13",
+  "DatasetVersion": "1.0.14",
   "EthicsApprovals": [
     "The Internal Review Board of the Medical Faculty of the University of Tubingen approved the experiment reported in this study."
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }

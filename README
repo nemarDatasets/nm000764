@@ -21,6 +21,7 @@ The dataset used for the psychophysiological assessment of four patients with am
 ## Contents of this copy
 
 - Recordings converted: 8 of 8 selected (nirx files in the release); subjects: 4; total duration: 4.61 h.
+- This copy in numbers: 4 participants (sub-01, sub-04, sub-09, sub-17); 6 sessions (sub-01 ses-1; sub-04 ses-1 and ses-2; sub-09 ses-1; sub-17 ses-1 and ses-2); 16 recordings, all task BCI: 8 fNIRS recordings (SNIRF, 96 channels each = 48 source-detector pairs x 2 wavelengths, 3.47 Hz) and 8 EEG recordings (BrainVision, 500 Hz; 7 EEG, 2 EMG and 4 EOG channels each, plus 1 MISC channel in 6 of them). Runs per session: sub-04 ses-2 and sub-09 ses-1 have runs 1 and 2, every other session run 1.
 - fNIRS recording files found by the census, by format: {'nirx': 8}. Only the nirx files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'eeg': 42, 'vhdr': 42, 'vmrk': 42, 'mat': 30, 'ds_store': 27, 'nosatflags_wl2': 7, 'nosatflags_wl1': 7, 'pdf': 4}. They stay available from the source repository.
 - Tasks (BIDS task labels): BCI.
@@ -70,7 +71,7 @@ The dataset used for the psychophysiological assessment of four patients with am
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/zenodo_4501987/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/: not included in this copy. The original release files (zenodo_4501987) stay available from the source record (SourceDatasets); the conversion code in code/ reads them from a local download.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
