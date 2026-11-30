@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome",
-  "description": "Multimodal neurophysiological recordings from four patients with amyotrophic lateral sclerosis in the completely locked-in state (CLIS), who have no means of communication. The dataset contains simultaneous fNIRS (NIRx, 760/850 nm) and EEG, EOG and EMG recorded during brain-computer interface (BCI) sessions. This copy is a BIDS 1.10 conversion (SNIRF and BrainVision) of the public Zenodo release.",
-  "methods_description": "fNIRS was recorded with a NIRx system (760 and 850 nm, continuous-wave intensity) simultaneously with BrainVision EEG, EOG and EMG sampled at 500 Hz during BCI blocks. Sessions correspond to recording days and runs to blocks. NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Multimodal neurophysiological recordings from four patients with amyotrophic lateral sclerosis in the completely locked-in state (CLIS), who had no means of communication. The dataset contains simultaneous fNIRS (NIRx, converted to SNIRF) and EEG, EOG and EMG (BrainVision) recorded during brain-computer interface sessions across several days. It is a BIDS conversion of a public Zenodo release and supports psychophysiological assessment of CLIS.",
+  "methods_description": "fNIRS was recorded with a NIRx system (48 source-detector pairs, 760 and 850 nm, 3.47 Hz). EEG was recorded simultaneously at 500 Hz together with EOG and EMG channels during BCI task blocks, with each day treated as a session and each block as a run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,9 +11,31 @@
   },
   "keywords": [
     {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Amyotrophic Lateral Sclerosis",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
+    },
+    {
+      "term": "completely locked-in syndrome"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
       "term": "Electrooculography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004588"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
     }
   ],
   "related_identifiers": [
@@ -35,7 +57,7 @@
     {
       "identifier": "10.1016/j.clinph.2021.01.013",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -60,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f15cba7b5ac378b0c9b1bd56ee6c58f561a2d76ac687d7c7ba10c0c844f9683d"
+  "source_hash": "3d71e305c9db603280326d10155743701469cbe1c4d9a7ae4aeb98cecc990683"
 }
