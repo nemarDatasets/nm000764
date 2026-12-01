@@ -1,3 +1,11 @@
+1.0.15 2026-12-01
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: HowToAcknowledge citation.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-11-30
   - README and code/README: sourcedata/ is stated as not included (the README listed sourcedata/zenodo_4501987/, which is not in this copy).
   - README: participants, sessions, recordings, data types, formats, channel counts and sampling rates stated as counted from the files (4 participants, 6 sessions, 8 fNIRS SNIRF and 8 EEG BrainVision recordings).

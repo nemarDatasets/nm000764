@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 The dataset used for the psychophysiological assessment of four patients with amyotrophic lateral sclerosis (ALS) at advanced stages of the diseases with no means of communication, referred to as complete locked-in syndrome (CLIS). These datasets contain electroencephalogram (EEG), [...]
 
+
+## Citation and contact
+
+Chaudhary, Ujwal. "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome". https://zenodo.org/record/4501987. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: zenodo (zenodo:4501987)
@@ -17,6 +22,17 @@ The dataset used for the psychophysiological assessment of four patients with am
 - Publication year: 2021
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Candidate paper (census link possible, not confirmed): doi:10.1016/j.clinph.2021.01.013 (Neurophysiological aspects of the completely locked-in syndrome in patients with advanced amyotrophic lateral sclerosis)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The Internal Review Board of the Medical Faculty of the University of Tubingen approved the experiment reported in this study..
+
+
+## At a glance
+
+- 4 participant(s); 8 SNIRF recording(s); task(s): BCI; device (sidecar): NIRx Medizintechnik GmbH NIRSport 8x8 Tandem; sampling 3.47222 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

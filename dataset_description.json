@@ -27,14 +27,14 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.4501988",
+      "DOI": "10.5281/zenodo.4501988",
       "URL": "https://zenodo.org/record/4501987"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.14",
+  "HowToAcknowledge": "Please cite Chaudhary, Ujwal. \"A Dataset of neurophysiological measurements of patients with completely locked-In syndrome\". https://zenodo.org/record/4501987, and this NEMAR deposit.",
+  "DatasetVersion": "1.0.15",
   "EthicsApprovals": [
     "The Internal Review Board of the Medical Faculty of the University of Tubingen approved the experiment reported in this study."
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }
