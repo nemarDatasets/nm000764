@@ -1,3 +1,9 @@
+1.0.16 2026-12-02
+  - README reconciled with pinned Zenodo source 10.5281/zenodo.4501988 (explicitly CC-BY-4.0): removed unconfirmed-licence boilerplate and removed the obsolete no-associated-paper statement.
+  - README and HowToAcknowledge cite 10.1016/j.clinph.2021.01.013 as the related study and distinguish it from dataset DOI 10.5281/zenodo.4501988.
+  - README consistently states that this conversion includes eight paired EEG (BrainVision) and eight paired fNIRS (SNIRF) BCI recordings (16 recordings total across 4 participants and 6 sessions), not the entire source archive.
+  - No recording or data file changed; Version and DatasetVersion set to 1.0.16.
+
 1.0.15 2026-12-01
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
