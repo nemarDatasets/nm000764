@@ -36,5 +36,6 @@
   "EthicsApprovals": [
     "The Internal Review Board of the Medical Faculty of the University of Tubingen approved the experiment reported in this study."
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.16",
+  "DatasetDOI": "10.82901/nemar.nm000764"
 }
