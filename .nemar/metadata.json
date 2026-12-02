@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "A Dataset of neurophysiological measurements of patients with completely locked-In syndrome",
-  "description": "This dataset contains simultaneous fNIRS, EEG, EOG and EMG recordings acquired during brain-computer interface (BCI) sessions in four patients with amyotrophic lateral sclerosis (ALS) in the completely locked-in state (CLIS). It supports psychophysiological assessment of patients who have no means of communication. This copy is a BIDS conversion (BIDS-NIRS/SNIRF plus BrainVision EEG) of the public Zenodo release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport 8x8 Tandem system (48 source-detector pairs, 760 and 850 nm, 3.47 Hz). EEG, EOG and EMG were recorded in BrainVision format at 500 Hz during BCI blocks across sessions (days). The NIRx exports were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains simultaneous fNIRS and EEG (with EOG and EMG) recordings from four patients with amyotrophic lateral sclerosis in the completely locked-in state (CLIS). The recordings were collected during brain-computer interface (BCI) sessions for psychophysiological assessment. This BIDS copy is a subset of the public Zenodo release: eight paired fNIRS (SNIRF) and eight paired EEG (BrainVision) recordings across 4 participants and 6 sessions.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport 8x8 Tandem (96 channels, 760 and 850 nm, about 3.47 Hz). EEG was recorded with BrainVision at 500 Hz, with EOG and EMG channels, during BCI blocks. NIRx exports were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,19 +25,17 @@
       "term": "completely locked-in syndrome"
     },
     {
-      "term": "locked-in syndrome"
-    },
-    {
       "term": "brain-computer interface"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "EOG"
-    },
-    {
-      "term": "EMG"
+      "term": "Electrooculography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
     }
   ],
   "related_identifiers": [
@@ -84,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "14633d46f21de80d3a5cad5fff0a9d71ea1bc2d9223cb4824cca36bc701d70d5"
+  "source_hash": "ae7d6bc35a85439700de80291aabc1c0aa6d0d998235e819a0333791bce7ac61"
 }
